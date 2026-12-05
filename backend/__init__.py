@@ -1,1 +1,3 @@
- # __init__.py
+"""EmotionDetection package initialization."""
+
+from . import emotion_detection
